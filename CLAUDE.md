@@ -813,13 +813,13 @@ Before completing any task, verify:
 ## Final Instructions
 
 ### 27. Daily Development Practices
-- **Always run tests** before committing
+- **Run the tests of the touched packages** before committing (full suite and integration tests in the weekly run)
 - **Use go build** frequently during development
 - **Apply golangci-lint suggestions** for code quality
 - **Format code** with gofmt
 - **Review changes** for architectural compliance
 - **Update documentation** when changing APIs
-- **Run integration tests** before merging
+- **Run integration tests** in the weekly run, and before a release
 
 ### 28. Long-term Maintainability
 - **Prefer explicit over implicit** code
