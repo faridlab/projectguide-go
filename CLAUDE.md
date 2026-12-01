@@ -813,7 +813,7 @@ Before completing any task, verify:
 ## Final Instructions
 
 ### 27. Daily Development Practices
-- **Run the tests of the touched packages** before committing (full suite and integration tests in the weekly run)
+- **Run the tests of the touched packages and of the packages that import a changed exported API** (one step out, never `./...`) before committing (full suite and integration tests in the weekly run)
 - **Use go build** frequently during development
 - **Apply golangci-lint suggestions** for code quality
 - **Format code** with gofmt
